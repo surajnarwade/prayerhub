@@ -1,0 +1,7 @@
+services:
+  prayerhub:
+    build: .
+    container_name: prayerhub-web
+    ports:
+      - "5173:80"
+    restart: unless-stopped

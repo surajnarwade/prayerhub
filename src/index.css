@@ -1,0 +1,107 @@
+:root {
+  --saffron: #ff7a1a;
+  --saffron-deep: #e85d00;
+  --maroon: #7c1d3f;
+  --maroon-deep: #560f2a;
+  --gold: #d9a441;
+  --cream: #fdf6ec;
+  --ink: #2b1a20;
+  --ink-soft: #6d5a61;
+  --card: #ffffff;
+  --bg: #faf3ea;
+  --border: rgba(201, 79, 0, 0.16);
+  --title: #b84a00;
+  --accent: #c94f00;
+  --bar-from: #e85d00;
+  --bar-to: #ff9933;
+  --chip-ink: #8a5a0c;
+  --tint-glow: rgba(255, 122, 26, 0.26);
+  --tint-top: rgba(253, 246, 236, 0.82);
+  --tint-bottom: rgba(250, 243, 234, 0.96);
+  --shadow-sm: 0 1px 3px rgba(43, 26, 32, 0.08);
+  --shadow-md: 0 8px 24px rgba(43, 26, 32, 0.12);
+  --shadow-lg: 0 20px 48px rgba(43, 26, 32, 0.18);
+  --radius: 18px;
+  --radius-lg: 26px;
+
+  --sans: 'Noto Sans Devanagari Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #171019;
+    --card: #221724;
+    --ink: #f3e9ee;
+    --ink-soft: #b7a4ad;
+    --border: rgba(217, 164, 65, 0.18);
+    --title: #ffc58a;
+    --accent: #ff8a3d;
+    --bar-from: #8f3600;
+    --bar-to: #c24d00;
+    --chip-ink: var(--gold);
+    --tint-glow: rgba(217, 164, 65, 0.14);
+    --tint-top: rgba(23, 16, 25, 0.86);
+    --tint-bottom: rgba(23, 16, 25, 0.97);
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+    --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.55);
+  }
+}
+
+:root[data-theme='dark'] {
+  --bg: #171019;
+  --card: #221724;
+  --ink: #f3e9ee;
+  --ink-soft: #b7a4ad;
+  --border: rgba(217, 164, 65, 0.18);
+  --title: #ffc58a;
+  --accent: #ff8a3d;
+  --bar-from: #8f3600;
+  --bar-to: #c24d00;
+  --chip-ink: var(--gold);
+  --tint-glow: rgba(217, 164, 65, 0.14);
+  --tint-top: rgba(23, 16, 25, 0.86);
+  --tint-bottom: rgba(23, 16, 25, 0.97);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.55);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100svh;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
